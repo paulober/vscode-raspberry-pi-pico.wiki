@@ -10,6 +10,7 @@ Install extension with `code --install-extension path-to.vsix` or in the GUI `Ex
 - Add via `pico-sdk-manager add 1.5.0 /path/to/pico-sdk /path/to/toolchain/bin`
 
 ### Gerneral
+- Visual Studio Code v1.80.0 or later
 - cmake executable in PATH
 - ninja executable in PATH
 - python3 executable in PATH
