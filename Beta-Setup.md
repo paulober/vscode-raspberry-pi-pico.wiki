@@ -2,7 +2,7 @@ Install extension with `code --install-extension path-to.vsix` or in the GUI `Ex
 
 ## Make sure you meet following requirements:
 ### Windows
-- Pico-SDK v1.5.0 is installed thought Windows Installer
+- Pico-SDK v1.5.0 or newer is installed thought Windows Installer
 
 ### macOS & Linux
 - Pico-sdk installed (don't have to be in PATH)
@@ -17,9 +17,10 @@ Install extension with `code --install-extension path-to.vsix` or in the GUI `Ex
 
 ## Getting started 
 - Open VS Code
-- Ctrl+Shift+P or Cmd+Shift-P (Mac)
+- Ctrl+Shift+P (Win/Lin) or Cmd+Shift-P (Mac)
 - Type `Raspberry Pi Pico: New Pico Project`
 - ... follow instructions in GUI...
-- A new VS Code Window will open (currently it is recommended to close both Windows again an open the new folder like normal)
+- (Wait while it is generating the new project in the background)
+- A new VS Code Window will open
 - You'll see a SDK selector in the bottom right bar
 - Launch configurations currently require cmake-tools and OpenOCD (couldn't test these but they are from the pico project generator project)
