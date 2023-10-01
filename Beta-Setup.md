@@ -2,7 +2,7 @@ Install extension with `code --install-extension path-to.vsix` or in the GUI `Ex
 
 ## Make sure you meet following requirements:
 ### Windows
-- be `x86_64` no `arm64` supported on Windows
+- be `x86_64`, no `arm64` supported on Windows
 
 ### macOS & Linux
 - `x64` and `arm64` supported
