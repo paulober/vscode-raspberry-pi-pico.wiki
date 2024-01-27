@@ -3,7 +3,7 @@ Install extension with `code --install-extension path-to.vsix` or in the GUI `Ex
 ## Make sure you meet following requirements:
 
 ### Gerneral
-- Visual Studio Code v1.83.0 or later
+- Visual Studio Code `v1.85.2` or later
 - Native C/C++ compiler (in PATH), supported compilers are: `gcc` and `clang`
 ### Windows
 - be `x86_64`, no `arm64` supported on Windows
